@@ -1,3 +1,3 @@
 ▶ PATREON: Want to support my work? Become a Patreon! https://www.patreon.com/Captain_Bob
 ▶ DONATE: Consider making a donation to improve video quality and fund my Flight Training: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=H4MLB9GPEUEX4&item_name=Flight+Simulation+and+Video+Production&currency_code=USD&source=url
-▶ INSTAGRAM Follow @CaptainBobSim on Instagram for a little bit of behind the scenes. https://www.instagram.com/captainbobsim/ to share your sim with me on Instagram, use #cessna172sday in your photo.
+▶ MERCH: https://teespring.com/stores/captain-bob
