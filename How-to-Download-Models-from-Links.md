@@ -1,4 +1,4 @@
-Go to the [spreadsheet:](https://docs.google.com/spreadsheets/d/1PClelHtWd3HWM-4E4RQvf7FtlqrC03PmzhzorxXTbhs/edit?usp=sharing)
+Go to the [spreadsheet:](https://docs.google.com/spreadsheets/d/1PClelHtWd3HWM-4E4RQvf7FtlqrC03PmzhzorxXTbhs/edit?usp=sharing){:target="_blank"}
 Under the Simple PBS tab, you will find the PBS, or Product Breakdown System.
 Each row represents a part of the 172, and those with links allow you to view them in the Autodesk Viewer.
 [![Simple-PBS-Links.jpg](https://i.postimg.cc/6pqmXyP7/Simple-PBS-Links.jpg)](https://postimg.cc/18xH05sP)
