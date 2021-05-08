@@ -1,1 +1,1 @@
-Here is where Section 1 documentation will be placed.
+Section one consists of a base, a rib structure, and skin.
