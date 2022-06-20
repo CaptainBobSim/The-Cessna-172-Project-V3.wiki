@@ -7,6 +7,8 @@
 * Circuit breakers are wrong color
 * Switches have edges ground off
 * Radio extends beyond bounds
+* Thicken where your hand rests yoke #66 Should I make the yoke ugly on purpose? #59
+
 
 ## Stuff that's waaay deep
 * CDI fluctuates at certain speeds of the propeller - we could induce a logic thing that makes this happen.
