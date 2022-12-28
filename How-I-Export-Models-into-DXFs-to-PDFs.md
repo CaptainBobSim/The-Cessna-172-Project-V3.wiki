@@ -6,3 +6,5 @@
 * Import DXF into Inkscape
 * Save a Inkscape Copy as a PDF
 * Save an Inkscape Copy as an Inkscape SVG (so you can return to edit)
+
+Scaling is important! Make sure to import dxf as mm if your model is in mm.
