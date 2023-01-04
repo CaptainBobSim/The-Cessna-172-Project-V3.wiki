@@ -8,6 +8,9 @@
 * Switches have edges ground off
 * Radio extends beyond bounds
 * Thicken where your hand rests yoke #66 Should I make the yoke ugly on purpose? #59
+* Gyro flag for Attitude Indicator #181
+* Turn Coordinator OFF Indication
+* Little screws on all instrument decals
 
 
 ## Stuff that's waaay deep
