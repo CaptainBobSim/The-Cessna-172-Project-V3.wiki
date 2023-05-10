@@ -11,6 +11,7 @@
 * Gyro flag for Attitude Indicator #181
 * Turn Coordinator OFF Indication
 * Little screws on all instrument decals
+* Attitude Indicator needs a GYRO flag
 
 
 ## Stuff that's waaay deep
