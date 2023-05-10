@@ -6,12 +6,11 @@
 * Map box hinge isn't hidden
 * Circuit breakers are wrong color
 * Switches have edges ground off
-* Radio extends beyond bounds
+* V1 radio size is incorrect (Radio extends beyond bounds)
 * Thicken where your hand rests yoke #66 Should I make the yoke ugly on purpose? #59
 * Gyro flag for Attitude Indicator #181
 * Turn Coordinator OFF Indication
 * Little screws on all instrument decals
-* Attitude Indicator needs a GYRO flag
 
 
 ## Stuff that's waaay deep
