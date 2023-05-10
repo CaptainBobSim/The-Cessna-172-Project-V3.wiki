@@ -12,6 +12,8 @@
 * Turn Coordinator OFF Indication
 * Little screws on all instrument decals
 
+-- If you want to do any of this contact CaptainBobSim@gmail.com --
+
 
 ## Stuff that's waaay deep
 * CDI fluctuates at certain speeds of the propeller - we could induce a logic thing that makes this happen.
